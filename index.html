@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Import Pacifico font from Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Instagram</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            scrollbar-width: none;
+
+        }
+
+        .container {
+            width: 100dvw;
+            height: 100dvh;
+            background-color: rebeccapurple;
+        }
+
+        .main {
+            width: 80%;
+            min-height: 100dvh;
+            display: flex;
+            justify-content: center;
+            /* align-items: center; */
+            /* background-color: rgb(121, 121, 24); */
+            background-color: rgb(16, 16, 16);
+            float: right;
+        }
+
+        .leftbar {
+            width: 20%;
+            height: 100dvh;
+            background-color: rgb(16, 16, 16);
+            position: fixed;
+            top: 0;
+            left: 0;
+            border-right: 1px solid grey;
+
+        }
+
+        .insta {
+            margin: 10px;
+            padding: 10px;
+            margin-bottom: 20px;
+            font-family: 'Pacifico', cursive;
+            font-size: 30px;
+            color: white;
+            letter-spacing: 1.5px;
+            font-weight: 400;
+            cursor: pointer;
+        }
+
+        .rightbar {
+            width: 30%;
+            height: 70dvh;
+            /* background-color: red; */
+            /* background-color: rgb(16, 16, 16); */
+
+        }
+
+        .common {
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            margin: 20px;
+            margin-left: 10px;
+            padding: 10px;
+            border-radius: 10px;
+            color: white;
+            cursor: pointer;
+            font-size: 23px;
+
+            i {
+                margin-right: 15px;
+            }
+        }
+
+        .common:hover {
+            background-color: rgb(51, 51, 51);
+        }
+
+        .content {
+            width: 70%;
+            min-height: 100dvh;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-direction: column;
+            /* margin: 10px; */
+            /* padding: 10px; */
+            /* background-color: orange; */
+            background-color: rgb(16, 16, 16);
+
+        }
+
+        .box {
+            width: 75%;
+            min-height: 600px;
+            /* background-color: aqua; */
+            background-color: rgb(16, 16, 16); 
+            margin: 10px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            /* border: 2px solid white; */
+        }
+
+        .b1 {
+
+            width: 80%;
+            height: 80%;
+            background-size: cover;
+        }
+
+        .story {
+            width: 78%;
+            height: 120px;
+            /* background-color: brown; */
+            background-color: rgb(16, 16, 16);
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            overflow: scroll;
+        }
+
+        .stories {
+            width: 80px;
+            height: 80px;
+            background-color: aqua;
+            margin: 10px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .id {
+            width: 100%;
+            height: 10%;
+            /* background-color: black; */
+            display: flex;
+            justify-content: start;
+            align-items: center;
+
+        }
+
+        .profile {
+            width: 50px;
+            height: 50px;
+            border-radius: 50px;
+            background-color: blue;
+            display: flex;
+
+        }
+
+        .idname {
+            width: 80%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            /* background-color: azure; */
+            color: white;
+            margin-left: 5px;
+
+
+        }
+
+        .post {
+            width: 100%;
+            height: 75%;
+            background-color: brown;
+            margin: 20px 0;
+            border: 2px solid gray;
+        }
+
+        .acc {
+            width: 100%;
+            height: 20%;
+            /* background-color: black; */
+            display: flex;
+            justify-content: start;
+            align-items: center;
+
+
+        }
+
+        .sug {
+            margin: 10px;
+            margin-top: 10px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            /* background-color: aqua; */
+
+
+            b1 {
+                margin-left: 39%;
+            }
+
+        }
+
+        .sc {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+
+            b3 {
+                margin-left: 18px;
+                margin-bottom: 10px;
+                color: white;
+            }
+        }
+
+        .mes {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 18%;
+            height: 50px;
+            background-color: rgba(77, 77, 77, 0.432);
+            border-radius: 50px;
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            font-size: 30px;
+            padding: 5px;
+            b{
+                margin-left: 10px;
+            }
+        }
+        .mes:hover{
+            background-color: rgb(78, 77, 77);
+            cursor: pointer;
+        }
+
+        .switch {
+            margin-left: 40%;
+            color: rgb(100, 100, 300);
+        }
+
+        .follow {
+            margin-left: 30%;
+            color: rgb(100, 100, 300);
+
+        }
+
+        .dots {
+            margin-left: 80%;
+            color: white;
+            font-size: px;
+
+        }
+
+        .idnames {
+            display: flex;
+            width: 90%;
+            justify-content: space-between;
+            align-items: center;
+            /* background-color: aqua; */
+            color: white;
+            margin-left: 10px;
+        }
+
+        .maindown {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            i {
+                color: white;
+                font-size: 25px;
+            }
+        }
+
+        .down {
+            width: 20%;
+            /* background-color: blue; */
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .comments {
+            color: white;
+            margin-top: 10px;
+
+            b3 {
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="leftbar">
+            <div class="insta">Instagram</div>
+            <div class="group">
+                <div class="common">
+                    <i class="fa-solid fa-house"></i>
+                    <p>Home</p>
+                </div>
+                <div class="common">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <p>Search</p>
+                </div>
+                <div class="common">
+                    <i class="fa-solid fa-compass"></i>
+                    <p>Explore</p>
+                </div>
+                <div class="common">
+                    <i class="fa-solid fa-clapperboard"></i>
+                    <p>Reels</p>
+                </div>
+                <div class="common">
+                    <i class="fa-brands fa-facebook-messenger"></i>
+                    <p>Messages</p>
+                </div>
+                <div class="common">
+                    <i class="fa-regular fa-square-plus"></i>
+                    <p>Create</p>
+                </div>
+                <div class="common">
+                    <i class="fa-solid fa-bars"></i>
+                    <p>Menu</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="main">
+            <div class="mes">
+                <i class="fa-brands fa-facebook-messenger"></i>
+                <b>Messages</b>
+            </div>
+            <div class="content">
+
+                <div class="story">
+                    <div class="sc">
+                        <div class="stories">
+                            <img class="stories" src="insta.jpeg" alt="">
+                        </div>
+                        <div class="storyname">
+                            <b3>Instagram</b3>
+                        </div>
+                    </div>
+                    <div class="sc">
+                        <div class="stories">
+                            <img class="stories" src="bcci.png" alt="">
+                        </div>
+                        <div class="storyname">
+                            <b3>Cric_India</b3>
+                        </div>
+                    </div>
+                    <div class="sc">
+                        <div class="stories">
+                            <img class="stories" src="viratpic.webp" alt="">
+                        </div>
+                        <div class="storyname">
+                            <b3>Virat_kohli</b3>
+                        </div>
+                    </div>
+                    <div class="sc">
+                        <div class="stories">
+                            <img class="stories" src="srh.jpg" alt="">
+                        </div>
+                        <div class="storyname">
+                            <b3>Srhyderabad</b3>
+                        </div>
+                    </div>
+                    <div class="sc">
+                        <div class="stories">
+                            <img class="stories" src="dhoni.jpg" alt="">
+                        </div>
+                        <div class="storyname">
+                            <b3>_msDhoni</b3>
+                        </div>
+                    </div>
+                    <div class="sc">
+                        <div class="stories">
+                            <img class="stories" src="stokes.jpg" alt="">
+                        </div>
+                        <div class="storyname">
+                            <b3>BenStokes</b3>
+                        </div>
+                    </div>
+                    <div class="sc">
+                        <div class="stories">
+                            <img class="stories" src="rohit.jpg" alt="">
+                        </div>
+                        <div class="storyname">
+                            <b3>Rohit_sharma</b3>
+                        </div>
+                    </div>
+                    <div class="sc">
+                        <div class="stories">
+                            <img class="stories" src="arjunreddy.png" alt="">
+                        </div>
+                        <div class="storyname">
+                            <b3>Arjun_Reddy</b3>
+                        </div>
+                    </div>
+
+
+                </div>
+                <div class="box">
+                    <div class="id">
+                        <div class="profile">
+                            <img class="profile" src="bcci.png" alt="" width="100%" height="100%">
+                        </div>
+
+                        <div class="idnames">
+                            <b>BCCI</b>
+                            <i class="fa-solid fa-ellipsis"></i>
+                        </div>
+                    </div>
+                    <div class="post">
+                        <img src="ipl.png" alt="" width="100%" height="100%">
+                    </div>
+                    <div class="maindown">
+                        <div class="down">
+                            <i class="fa-regular fa-heart"></i>
+                            <i class="fa-regular fa-comment"></i>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </div>
+                        <div class="save">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                    </div>
+                    <div class="comments">
+                        <b3>view all comments</b3>
+                        <p>Add a comment..</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="id">
+                        <div class="profile">
+                            <img class="profile" src="sbob.jpg" alt="" width="100%" height="100%">
+                        </div>
+                        <div class="idnames">
+                            <b>Sponge_bob</b>
+                            <i class="fa-solid fa-ellipsis"></i>
+                        </div>
+                    </div>
+                    <div class="post">
+                        <img src="sbob.jpg" alt="" width="100%" height="100%">
+                    </div>
+                    <div class="maindown">
+                        <div class="down">
+                            <i class="fa-regular fa-heart"></i>
+                            <i class="fa-regular fa-comment"></i>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </div>
+                        <div class="save">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                    </div>
+                    <div class="comments">
+                        <b3>view all comments</b3>
+                        <p>Add a comment..</p>
+                    </div>
+                </div>
+                <div class="box">
+
+                    <div class="id">
+                        <div class="profile">
+                            <img class="profile" src="srh.jpg" alt="" width="100%" height="100%">
+                        </div>
+
+                        <div class="idnames">
+                            <b>Sunrisers_hyderabd</b>
+                            <i class="fa-solid fa-ellipsis"></i>
+                        </div>
+                    </div>
+                    <div class="post">
+                        <img src="srh.jpg" alt="" width="100%" height="100%">
+                    </div>
+                    <div class="maindown">
+                        <div class="down">
+                            <i class="fa-regular fa-heart"></i>
+                            <i class="fa-regular fa-comment"></i>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </div>
+                        <div class="save">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                    </div>
+                    <div class="comments">
+                        <b3>view all comments</b3>
+                        <p>Add a comment..</p>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="id">
+                        <div class="profile">
+                            <img class="profile" src="arjunreddy.png" alt="" width="100%" height="100%">
+                        </div>
+
+                        <div class="idnames">
+                            <b>Arjun_Reddy</b>
+                            <i class="fa-solid fa-ellipsis"></i>
+                        </div>
+                    </div>
+                    <div class="post">
+                        <img src="arjunreddy.png" alt="" width="100%" height="100%">
+                    </div>
+                    <div class="maindown">
+                        <div class="down">
+                            <i class="fa-regular fa-heart"></i>
+                            <i class="fa-regular fa-comment"></i>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </div>
+                        <div class="save">
+                            <i class="fa-regular fa-bookmark"></i>
+                        </div>
+                    </div>
+                    <div class="comments">
+                        <b3>view all comments</b3>
+                        <p>Add a comment..</p>
+                    </div>
+                </div>
+            </div>
+            <div class="rightbar">
+                <div class="acc">
+                    <div class="profile">
+                        <img class="profile" src="arjunreddy.png" alt="" width="100%" height="100%">
+                    </div>
+
+                    <div class="idname">
+                        <div class="accnames">
+                            <b>Arjun</b>
+                            <p>Arjun Reddy</p>
+                        </div>
+                        <div class="switch">
+                            <h4>Switch</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="sug">
+                    <b>Suggested for you</b>
+                    <b1>See All</b1>
+                </div>
+                <div class="acc">
+                    <div class="profile">
+                        <img class="profile" src="arjunreddy.png" alt="" width="100%" height="100%">
+                    </div>
+
+                    <div class="idname">
+                        <div class="accnames">
+                            <b>Amit</b>
+                            <p>followed by preethi.</p>
+                        </div>
+                        <div class="follow">
+                            <h4>Follow</h4>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="acc">
+                    <div class="profile">
+                        <img class="profile" src="arjunreddy.png" alt="" width="100%" height="100%">
+                    </div>
+
+                    <div class="idname">
+                        <div class="accnames">
+                            <b>Preethi</b>
+                            <p>followed by Arjun_r.</p>
+                        </div>
+                        <div class="follow">
+                            <h4>Follow</h4>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="acc">
+                    <div class="profile">
+                        <img class="profile" src="arjunreddy.png" alt="" width="100%" height="100%">
+                    </div>
+
+                    <div class="idname">
+                        <div class="accnames">
+                            <b>iron_man</b>
+                            <p>followed by Tony_s..</p>
+                        </div>
+                        <div class="follow">
+                            <h4>Follow</h4>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="acc">
+                    <div class="profile">
+                        <img class="profile" src="arjunreddy.png" alt="" width="100%" height="100%">
+                    </div>
+
+                    <div class="idname">
+                        <div class="accnames">
+                            <b>Meme_adda</b>
+                            <p>followed by memers.</p>
+                        </div>
+                        <div class="follow">
+                            <h4>Follow</h4>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
