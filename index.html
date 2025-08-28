@@ -57,6 +57,10 @@
             letter-spacing: 1.5px;
             font-weight: 400;
             cursor: pointer;
+
+            i {
+                display: none;
+            }
         }
 
         .rightbar {
@@ -106,7 +110,7 @@
             width: 75%;
             min-height: 600px;
             /* background-color: aqua; */
-            background-color: rgb(16, 16, 16); 
+            background-color: rgb(16, 16, 16);
             margin: 10px;
             padding: 10px;
             display: flex;
@@ -237,11 +241,13 @@
             align-items: center;
             font-size: 30px;
             padding: 5px;
-            b{
+
+            b {
                 margin-left: 10px;
             }
         }
-        .mes:hover{
+
+        .mes:hover {
             background-color: rgb(78, 77, 77);
             cursor: pointer;
         }
@@ -300,13 +306,152 @@
                 margin-bottom: 5px;
             }
         }
+
+        @media(max-width:1200px) {
+            .leftbar {
+                width: 60px;
+            }
+
+
+            .insta {
+                display: flex;
+                justify-content: start;
+                align-items: center;
+                padding: 15px;
+                border-radius: 10px;
+                color: white;
+                margin: 5px;
+                margin-top: 25px;
+                margin-bottom: 25px;
+
+                i {
+                    display: block;
+                    font-size: 25px;
+                }
+
+                p {
+                    display: none;
+                }
+            }
+
+            .insta:hover {
+                background-color: rgb(36, 36, 36);
+                cursor: pointer;
+            }
+
+            .common {
+                display: flex;
+                justify-content: start;
+                align-items: center;
+                padding: 15px;
+                border-radius: 10px;
+                color: white;
+                margin: 5px;
+
+                i {
+                    font-size: 23px;
+                }
+
+                p {
+                    display: none;
+                }
+            }
+
+            .main {
+                width: 95%;
+            }
+
+            .story {
+                margin-left: 20px;
+            }
+
+            .box {
+                margin-left: 20px;
+            }
+        }
+
+        @media(max-width:1000px) {
+            .rightbar {
+                display: none;
+            }
+
+            .main {
+                width: 94%;
+            }
+
+            .content {
+                width: 100%;
+            }
+
+            .story {
+                width: 68%;
+            }
+
+            .mes {
+                display: none;
+            }
+        }
+
+        @media(max-width:680px) {
+            .leftbar {
+                display: none;
+            }
+
+            .main {
+                width: 100%;
+            }
+
+            .story {
+                width: 100%;
+            }
+
+            .mes {
+                display: none;
+            }
+        }
+
+        @media(max-width:500px) {
+            .story {
+                width: 95%;
+                margin: 0px;
+                margin-bottom: 20px;
+            }
+
+            .box {
+                width: 95%;
+                margin: 0px;
+            }
+
+            .id {
+                width: 100%;
+            }
+
+            .maindown {
+                width: 100%;
+            }
+
+            .comments {
+                width: 100%;
+            }
+
+            .post {
+                width: 100%;
+            }
+
+            .mes {
+                display: none;
+            }
+        }
     </style>
 </head>
 
 <body>
     <div class="container">
         <div class="leftbar">
-            <div class="insta">Instagram</div>
+            <div class="insta">
+                <i class="fa-brands fa-instagram"></i>
+                <p>Instagram</p>
+            </div>
             <div class="group">
                 <div class="common">
                     <i class="fa-solid fa-house"></i>
@@ -542,7 +687,7 @@
                             <b>Arjun</b>
                             <p>Arjun Reddy</p>
                         </div>
-                        <div class="switch">
+                        <div class="follow">
                             <h4>Switch</h4>
                         </div>
                     </div>
